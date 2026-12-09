@@ -2,7 +2,7 @@
 // 策略：页面导航 = 网络优先；生产环境超过 3 秒没响应先回缓存，网络结果仍在后台写入缓存；离线时回缓存。
 //       静态资源 = cache-first。
 // 版本号由构建脚本按产物 hash 自动生成，内容一变就整体换新缓存，无需手动 bump。
-const VERSION = '58f755878190'; // 构建后由 scripts/sw-version.mjs 注入 dist 内容 hash
+const VERSION = '6be2bd0da85b'; // 构建后由 scripts/sw-version.mjs 注入 dist 内容 hash
 const CACHE = `cache-${VERSION}`;
 const NAV_TIMEOUT = 3000;
 const putCache = (request, res) => {
